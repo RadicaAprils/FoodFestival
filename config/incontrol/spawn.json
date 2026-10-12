@@ -26,7 +26,17 @@
   },
   {
     "mob": "minecraft:spider",
-    "maxheight": -28,
+    "maxheight": -19,
+    "result": "deny"
+  },
+  {
+    "mob": "spider_overhaul:cavern_spider",
+    "maxheight": -46,
+    "result": "deny"
+  },
+  {
+    "mob": "alexsmobs:centipede_head",
+    "minheight": -46,
     "result": "deny"
   },
   {
@@ -82,7 +92,7 @@
   },
   {
     "mob": "spider_overhaul:cavern_spider",
-    "random": 0.90,
+    "random": 0.80,
     "result": "deny"
   }
 ]

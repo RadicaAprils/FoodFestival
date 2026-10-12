@@ -176,7 +176,7 @@
     "maxdist": 64,
     "minheight": -37,
     "maxheight": -10,
-    "maxthis": 10
+    "maxthis": 5
     }
   },
   {
@@ -194,7 +194,7 @@
     "maxdist": 64,
     "minheight": -37,
     "maxheight": -10,
-    "maxthis": 8
+    "maxthis": 4
     }
   },
   {
@@ -248,7 +248,7 @@
     "maxdist": 64,
     "minheight": -46,
     "maxheight": -28,
-    "maxthis": 1
+    "maxthis": 2
     }
   },
   {
