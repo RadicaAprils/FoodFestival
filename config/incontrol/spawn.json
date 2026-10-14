@@ -86,11 +86,6 @@
     "result": "deny"
   },
   {
-    "mob": "minecraft:creeper",
-    "random": 0.50,
-    "result": "deny"
-  },
-  {
     "mob": "spider_overhaul:cavern_spider",
     "random": 0.80,
     "result": "deny"
