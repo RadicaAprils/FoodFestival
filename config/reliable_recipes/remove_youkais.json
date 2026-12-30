@@ -1,0 +1,37 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": [
+      "youkaisfeasts:shinnko_maki",
+      "youkaisfeasts:roe_california_roll",
+      "youkaisfeasts:raw_rice_powder_pork",
+      "youkaisfeasts:cod_roll",
+      "youkaisfeasts:nattou_gunkan",
+      "youkaisfeasts:raw_tutu_congee",
+      "youkaisfeasts:raw_kaguya_hime",
+      "youkaisfeasts:egg_nigiri",
+      "youkaisfeasts:otoro_nigiri",
+      "youkaisfeasts:tuna_nigiri",
+      "youkaisfeasts:kelp_roll",
+      "youkaisfeasts:kappa_maki",
+      "youkaisfeasts:salmon_roll",
+      "youkaisfeasts:tobiko_gunkan",
+      "youkaisfeasts:tekka_maki",
+      "youkaisfeasts:seagrass_gunkan",
+      "youkaisfeasts:lorelei_nigiri",
+      "youkaisfeasts:signature_mushroom_stew",
+      "youkaisfeasts:higan_soup",
+      "youkaisfeasts:hokkaido_salmon_hotpot",
+      "youkaisfeasts:pot_of_power_soup",
+      "youkaisfeasts:pot_of_tofu_crab_stew",
+      "youkaisfeasts:pot_of_shirayuki",
+      "youkaisfeasts:pot_of_cod_stew",
+      "youkaisfeasts:pot_of_han_palace",
+      "youkaisfeasts:pot_of_mushroom_soup",
+      "youkaisfeasts:pot_of_miso_soup",
+      "youkaisfeasts:pot_of_potato_soup",
+      "youkaisfeasts:pot_of_borscht",
+      "youkaisfeasts:pot_of_seafood_miso_soup"
+  ]
+  }
+]

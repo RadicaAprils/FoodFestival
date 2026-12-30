@@ -1,0 +1,165 @@
+
+#Disables certain types. Note that all these configs, like in any other mod, only hide stuff from tabs and disable their recipes
+[types]
+
+	[types.wood_type]
+
+		[types.wood_type.mynethersdelight]
+			powdery = true
+
+		[types.wood_type.natures_spirit]
+			redwood = true
+			sugi = true
+			wisteria = true
+			fir = true
+			willow = true
+			aspen = true
+			maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.wood_type.ramadandelight]
+			palm = true
+
+		[types.wood_type.collectorsreap]
+			lucuma = true
+
+	[types.leaves_type]
+
+		[types.leaves_type.fruitsdelight]
+			pear = true
+			hawberry = true
+			lychee = true
+			mango = true
+			persimmon = true
+			peach = true
+			orange = true
+			apple = true
+			mangosteen = true
+			bayberry = true
+			kiwi = true
+			fig = true
+			durian = true
+
+		[types.leaves_type.natures_spirit]
+			frosty_redwood = true
+			redwood = true
+			sugi = true
+			wisteria = true
+			white_wisteria = true
+			part_white_wisteria = true
+			blue_wisteria = true
+			part_blue_wisteria = true
+			pink_wisteria = true
+			part_pink_wisteria = true
+			purple_wisteria = true
+			part_purple_wisteria = true
+			frosty_fir = true
+			fir = true
+			willow = true
+			aspen = true
+			yellow_aspen = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.leaves_type.braziliandelight]
+			lemon = true
+			acai_palm = true
+			coconut_palm = true
+			budding_coconut_palm = true
+
+		[types.leaves_type.ramadandelight]
+			palm = true
+
+		[types.leaves_type.collectorsreap]
+			lucuma = true
+
+#Disables specific entries
+[entries]
+
+	[entries.wood_type]
+
+		[entries.wood_type.shutterup]
+			shutter = true
+
+		[entries.wood_type.woodworks]
+			trapped_chest = true
+			boards = true
+			chest = true
+			closet = true
+			beehive = true
+			bookshelf = true
+			chiseled_bookshelf = true
+			trapped_closet = true
+			ladder = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.hearth_and_home]
+			lattice = true
+			parquet = true
+			vertical_trim = true
+			trim = true
+			sanded_wood = false
+
+		[entries.wood_type.sob]
+			counter = true
+
+		[entries.wood_type.kaleidoscope_cookery]
+			cook_stool = true
+			chair = true
+			table = true
+
+		[entries.wood_type.carved_wood]
+			chiseled_bookshelf = true
+			log_bundle = false
+			trapped_chest = false
+			mosaic = false
+			carved_planks = true
+			smooth_boards = false
+			panels = true
+			campfire = true
+			beehive = true
+			boards = false
+			soul_campfire = true
+			pillar = true
+			stripped_log_bundle = false
+			barrel = true
+			tile_stairs = false
+			lantern = true
+			tile_slab = false
+			mosaic_stairs = false
+			chest = false
+			mosaic_slab = false
+			ladder = false
+			crafting_table = true
+			lantern_block = true
+			bookshelf = true
+			lectern = true
+			tiles = false
+
+	[entries.leaves_type]
+
+		[entries.leaves_type.woodworks]
+			leaf_pile = true
+
