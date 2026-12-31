@@ -113,4 +113,6 @@ event.custom(
   event.remove({ type: "alcocraftplus:beer_brewing" })
   event.remove({ type: "barbequesdelight:skewering" })
 
+  event.remove({ id: "ramadandelight:dye_from_wild_parsley" })
+
 })

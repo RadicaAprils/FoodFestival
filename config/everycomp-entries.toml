@@ -131,7 +131,7 @@
 			table = true
 
 		[entries.wood_type.carved_wood]
-			chiseled_bookshelf = true
+			chiseled_bookshelf = false
 			log_bundle = false
 			trapped_chest = false
 			mosaic = false
@@ -139,7 +139,7 @@
 			smooth_boards = false
 			panels = true
 			campfire = true
-			beehive = true
+			beehive = false
 			boards = false
 			soul_campfire = true
 			pillar = true
@@ -154,7 +154,7 @@
 			ladder = false
 			crafting_table = true
 			lantern_block = true
-			bookshelf = true
+			bookshelf = false
 			lectern = true
 			tiles = false
 
