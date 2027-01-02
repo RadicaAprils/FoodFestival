@@ -177,7 +177,9 @@
             "carved_wood:cherry_beehive",
             "woodworks:bamboo_beehive",
             "carved_wood:crimson_beehive",
-            "carved_wood:warped_beehive"
+            "carved_wood:warped_beehive",
+            "woodworks:bamboo_closet",
+            "woodworks:trapped_bamboo_closet"
         ]
     }
 ]
