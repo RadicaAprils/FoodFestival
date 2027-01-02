@@ -114,5 +114,31 @@ event.custom(
   event.remove({ type: "barbequesdelight:skewering" })
 
   event.remove({ id: "ramadandelight:dye_from_wild_parsley" })
+  event.remove({ id: "farmersdelight:bamboo_basket" })
+  event.remove({ id: "minecraft:scaffolding" })
+  event.remove({ id: "mynethersdelight:crafting/scaffolding_alt" })
+  event.remove({ id: "farmersdelight:scaffolding_from_canvas" })
+  event.remove({ id: "minecraft:stick_from_bamboo_item" })
+
+  event.custom(
+  {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "BAB",
+      "B B",
+      "B B"],
+    "key": {
+      "A": [
+        {"item":"farmersdelight:canvas"},
+        {"item":"minecraft:string"}
+      ],
+      "B": [
+        {"tag":"collectorsreap:dart_shooters"},
+        {"item":"minecraft:stick"}
+      ]
+    },
+    "result": {"item":"minecraft:scaffolding","count":6}
+  }).id('foof:scaffolding');
 
 })
